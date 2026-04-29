@@ -1,0 +1,66 @@
+body {
+    background: #e5e7eb;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    justify-content: center;
+    text-align: center;
+}
+
+.documento {
+    background: white;
+    width: 850px;
+    padding: 50px;
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1 {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.fecha {
+    font-size: 14px;
+    color: #444;
+}
+
+/* LINEA */
+.linea {
+    height: 5px;
+    background: #06b6d4;
+    margin: 20px 0 30px;
+    border-radius: 5px;
+}
+
+/* CAMPOS */
+.campo {
+    margin-bottom: 25px;
+}
+
+.campo span {
+    font-weight: 700;
+    display: block;
+    margin-bottom: 8px;
+    color: #111827;
+}
+
+.campo p {
+    border-bottom: 1px solid #d1d5db;
+    padding-bottom: 10px;
+    color: #374151;
+    line-height: 1.6;
+}
+
+/* HOVER SUAVE */
+.campo:hover p {
+    border-color: #06b6d4;
+}
